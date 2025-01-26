@@ -178,6 +178,9 @@ edg:Database-tableCount
 This means that when inference is executed, the focus node will receive values for the predicate edg:tableCount.
 This value can then be accessed by other node expressions using [ sh:path edg:tableCount ] implementing a simple form of backward chaining.
 
+Note that these inferred values do not need to be materialized as triples, and instead be computed on-demand.
+This means they are always up to date (truth maintenance), but are by default invisible to other graph operations such as SPARQL queries.  We need to set the correct expectations on that in the user base.
+
 ## Generalize sh:targetNode to allow any Node Expression
 
 This will allow the computation of flexible targets.
