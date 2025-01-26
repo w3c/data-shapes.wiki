@@ -174,7 +174,7 @@ edg:Database-tableCount
 This means that when inference is executed, the focus node will receive values for the predicate edg:tableCount.
 This value can then be accessed by other node expressions using [ sh:path edg:tableCount ] implementing a simple form of backward chaining.
 
-## Generalize sh:targetNode al allow any Node Expression
+## Generalize sh:targetNode to allow any Node Expression
 
 This will allow the computation of flexible targets.
 
@@ -196,7 +196,9 @@ Another downside is the learning curve, as the added expressiveness may look ali
 
 Like any gain in expressiveness, there will be corner cases where engines may "crash" due to infinite recursion etc.
 We did leave such cases undefined in the past and it hasn't really impacted the acceptance of SHACL except for theoretical pureness.
-However, many other languages including all programming languages also support recursion and allow infinite loops etc.
-SHACL should be a language that gets work done, without being artificially limited by theoretical corner cases.
+Furthermore, many other languages including all programming languages also support recursion and allow infinite loops etc.
+In my (Holger's) opinion, SHACL should be a language that gets work done, without being artificially limited by theoretical corner cases.
 
 Defining a SHACL Profile without any node expressions, can help address these problems.
+
+(Page started by @HolgerKnublauch, following discussiong on https://github.com/w3c/data-shapes/issues/215
