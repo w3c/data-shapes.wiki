@@ -2,7 +2,7 @@
 
 ## Derived properties
 
-There are plenty of use cases where the value of some properties (should) depend on other properties, or other assertions in the data graph.  These property values may be used for constraint checking, for display purposes or for querying.  For example, our GraphQL endpoint can return such derived properties when requested, but their triples are never asserted.  Since our forms depend on GraphQL, they can also display derived properties, computed on demand.
+There are plenty of use cases where the value of some properties (should) depend on other properties, or other assertions in the data graph.  These property values may be used for constraint checking, for display purposes or for querying.  For example, TopBraid's GraphQL endpoint can return such derived properties when requested, but their triples are never asserted.  Since TopBraid's forms depend on GraphQL, they can also display derived properties, computed on demand.
 
 Examples taken from TopBraid EDG built-in ontologies, in SHACL-AF 1.1 syntax
 
