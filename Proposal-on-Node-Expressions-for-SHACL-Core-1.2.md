@@ -118,6 +118,8 @@ skos:Concept-transitiveBroader
 ```
 
 which can then be, for example, rendered on a form.
+Such complex paths are fundamentally different from simple IRI predicate paths and sh:inversePath with an IRI property, because the latter can be edited easily while for complex paths it is difficult/impossible to guess which triples need to be asserted when a value is entered. For example, with sh:oneOrMorePath there could be any number of intermediate triples.
+Therefore, such properties are generally "read-only" like an inference that is derived from the explicitly asserted triples.
 
 Property paths use blank nodes with some *key properties* that identify the kind of path:
 
@@ -201,4 +203,4 @@ In my (Holger's) opinion, SHACL should be a language that gets work done, withou
 
 Defining a SHACL Profile without any node expressions, can help address these problems.
 
-(Page started by @HolgerKnublauch, following discussiong on https://github.com/w3c/data-shapes/issues/215
+(Page started by @HolgerKnublauch, following discussions on https://github.com/w3c/data-shapes/issues/215)
