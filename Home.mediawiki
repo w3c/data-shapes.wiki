@@ -1,0 +1,4 @@
+Welcome to the data-shapes wiki!
+
+
+* [[Proposal on Node Expressions for SHACL Core 1.2]]
