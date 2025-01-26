@@ -1,1 +1,7 @@
 Welcome to the data-shapes wiki!
+
+
+* [[Proposal on Node Expressions for SHACL Core 1.2]]
+* [Node Expressions](https://github.com/w3c/data-shapes/wiki/Proposal-on-Node-Expressions-for-SHACL-Core-1.2)
+* [[https://github.com/w3c/data-shapes/wiki/Proposal-on-Node-Expressions-for-SHACL-Core-1.2|Node Expressions]]
+* [[Proposal on Node Expressions for SHACL Core 1.2|Node Expressions]]
