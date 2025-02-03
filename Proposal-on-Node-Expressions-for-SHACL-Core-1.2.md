@@ -193,6 +193,13 @@ For most constraint parameters, allow any Node Expression that evaluates to a gi
 
 Optionally, Node Expressions could be allowed in other places such as sh:deactivated (we do this already in TopBraid). Once SHACL engines have implemented support for Node Expressions these become low-hanging fruits to implement across the board.
 
+## Summary of Changes (Affected Properties)
+
+- sh:path
+- (add a new property) sh:inferredProperty/sh:derivedProperty/sh:aliasProperty
+- sh:targetNode
+- all constraint parameters such as sh:minCount and sh:in could accept node expressions
+
 # Discussion
 
 If we elect to implement one or more of these changes, SHACL 1.2 will have a very significant gain in expressiveness. Also SHACL would be future-proofed because the library of Node Expressions can be extended through separate specs.
