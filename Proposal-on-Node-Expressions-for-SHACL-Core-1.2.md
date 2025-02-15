@@ -156,6 +156,29 @@ Vendors can also introduce their own Node Expression types for their specific ne
 
 This means that all existing sh:path constraints will continue to work, but we open up many more use cases including SPARQL queries (sh:select) and things like sh:if/then/else and sh:filterShape.
 
+Example:
+
+```
+g:City-fillColor
+    a sh:PropertyShape ;
+    sh:path g:fillColor ;
+    sh:datatype xsd:string ;
+    sh:name "fill color" ;
+    sh:path [
+        sh:if [
+            sh:exists [
+                sh:path [
+                    sh:inversePath g:capital ;
+                ] ;
+            ] ;
+        ] ;
+        sh:then "blue" ;
+        sh:else "red" ;
+    ] .
+```
+
+![Node Expression as sh:path Example](http://knublauch.com/images/SHACL-NE-Example.jpg)
+
 ## Add a property alias mechanism sh:inferredProperty or sh:alias
 
 When properties are essentially inferred (using a complex path or node expression) it is sometimes still beneficial to have a named property for those values.  Instead of sh:values, this could be achieved via:
