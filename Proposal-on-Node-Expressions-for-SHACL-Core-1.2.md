@@ -172,8 +172,8 @@ g:City-fillColor
                 ] ;
             ] ;
         ] ;
-        sh:then "blue" ;
-        sh:else "red" ;
+        sh:then "red" ;
+        sh:else "blue" ;
     ] .
 ```
 
